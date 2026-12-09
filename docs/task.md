@@ -119,4 +119,4 @@
 * В диагностике (логи) явно зафиксирован сигнал о сбое/задержке: видно, какое событие задержалось и почему.
 * Работодатель не увидел некорректный или неполный маршрут поездки.
 
-[Схема С1](/materials/C1.png)      [Схема С2](/materials/C2.png)
+[Схема С1](https://github.com/aplotnagina-ctrl/MOB-04/blob/main/materials/С1.png)      [Схема С2](https://github.com/aplotnagina-ctrl/MOB-04/blob/main/materials/С2.png)
