@@ -42,3 +42,5 @@
 [Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md)
 
 [Приемка разработанного прототипа](docs/acceptance-review.md) 
+
+[БРИФ](docs/brief.md)
